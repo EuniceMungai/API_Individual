@@ -1,0 +1,74 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #641e26;
+  padding: 30px;
+  margin: 0;
+}
+
+/* Form container */
+form {
+  max-width: 400px;
+  margin: auto;
+  background: #c3f806;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Submit button */
+input[type="submit"] {
+  margin-top: 20px;
+  background: #007BFF;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Style for user list (users.php) */
+ol {
+  max-width: 400px;
+  margin: 20px auto;
+  background: #c6fc02;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+ol li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+ol li:last-child {
+  border-bottom: none;
+}
